@@ -1,7 +1,7 @@
 
 import { connect } from 'cloudflare:sockets';
 
-let userID = '';
+let userID = 'b32c6d22-063d-4097-a2cd-cc6f469de732';
 let proxyIP = '';
 let DNS64Server = '';
 //let sub = '';
@@ -4207,4 +4207,5 @@ async function nginx() {
 	</html>
 	`
     return text;
+
 }
